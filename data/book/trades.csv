@@ -1,0 +1,7 @@
+trade_id,trade_date,side,position_id,par,price,kind,settle_date,counterparty
+T01,2025-01-06,buy,P148,3000000.0,0.995,par,2025-01-17,Dealer 1
+T02,2025-01-13,sell,P015,2500000.0,1.0025,par,2025-02-03,Dealer 2
+T03,2025-02-04,buy,P151,2000000.0,1.01,bond,2025-02-06,Dealer 3
+T04,2025-02-20,buy,P149,4000000.0,0.9875,par,2025-03-14,Dealer 1
+T05,2025-03-12,sell,P053,2000000.0,0.41,distressed,,Dealer 4
+T06,2025-03-27,buy,P150,5000000.0,0.99,par,,Dealer 2

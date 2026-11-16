@@ -1,0 +1,8 @@
+class,principal,margin,deferrable,moodys,fitch,issue_price,page
+A,183000000,0.0180,no,Aaa (sf),AAAsf,1.0000,1
+B,30000000,0.0315,no,Aa2 (sf),AAsf,1.0000,1
+C,19125000,0.0440,yes,A2 (sf),Asf,1.0000,1
+D,17250000,0.0660,yes,Baa3 (sf),BBBsf,1.0000,1
+E,17625000,0.0761,yes,Ba3 (sf),BB-sf,0.9200,1
+F,6000000,0.1032,yes,B3 (sf),B-sf,0.8901,1
+Sub,26280000,,,,,0.8797,1

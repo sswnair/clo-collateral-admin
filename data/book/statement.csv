@@ -1,0 +1,266 @@
+line_id,account,value_date,amount,ref,narrative
+L0001,interest,2025-01-14,-5412388.40,PD20250115,"Interest Proceeds to the Payment Account for January 15, 2025"
+L0002,interest,2025-01-15,36890.21,N0001,Kelgate Finco SAS Term Loan B: interest Oct 15 to Jan 15
+L0003,interest,2025-01-15,19070.70,N0002,Aurvale Topco B.V. Term Loan B: interest Oct 15 to Jan 15
+L0004,interest,2025-01-15,45786.67,N0003,Selton Finco Ltd Senior Secured Floating Rate Notes 2031: interest Oct 15 to Jan 15
+L0005,interest,2025-01-15,48182.50,N0004,Dorford Group Ltd Senior Secured Floating Rate Notes 2032: interest Oct 15 to Jan 15
+L0006,interest,2025-01-15,47266.79,N0005,Wexstead Topco S.L.U. Term Loan B: interest Oct 15 to Jan 15
+L0007,interest,2025-01-15,48001.49,N0006,Falgate Finco Limited Term Loan B: interest Oct 15 to Jan 15
+L0008,interest,2025-01-15,48022.82,N0007,Dorstone Finco Ltd Term Loan B: interest Oct 15 to Jan 15
+L0009,principal,2025-01-17,-2985000.00,T01,"Corwood Bidco GmbH Term Loan B: purchase of 3,000,000 at 99.500"
+L0010,interest,2025-01-29,7500.00,N0173,Oststone Midco GmbH Term Loan B: consent fee
+L0011,interest,2025-01-31,150000.00,N0018,Kelgate Finco SAS Term Loan A: scheduled repayment
+L0012,interest,2025-01-31,38161.69,N0019,Pelwick Midco SAS Term Loan B: interest Dec 31 to Jan 31
+L0013,interest,2025-01-31,20394.69,N0020,Gerwick Bidco SAS Term Loan B: interest Dec 31 to Jan 31
+L0014,interest,2025-01-31,12233.47,N0021,Braley Midco SAS Term Loan B: interest Dec 31 to Jan 31
+L0015,interest,2025-01-31,69766.20,N0022,Kelwick Topco SAS Term Loan B: interest Oct 31 to Jan 31
+L0016,interest,2025-01-31,42400.60,N0023,Selford Group SAS Term Loan B: interest Oct 31 to Jan 31
+L0017,interest,2025-01-31,10870.74,N0024,Aurfield Topco SAS Term Loan B: interest Dec 31 to Jan 31
+L0018,interest,2025-01-31,14636.40,N0025,Zenstead Bidco SAS Term Loan B: interest Dec 31 to Jan 31
+L0019,interest,2025-01-31,7820.02,N0026,Falbrook Holding SAS Term Loan B: interest Dec 31 to Jan 31
+L0020,interest,2025-01-31,48555.13,N0027,Gerfield Finco SAS Term Loan B: interest Oct 31 to Jan 31
+L0021,interest,2025-01-31,28892.44,N0029,Istmere Bidco SAS Term Loan B: interest Dec 31 to Jan 31
+L0022,interest,2025-01-31,13045.49,N0030,Wexmere Finco SAS Term Loan B: interest Dec 31 to Jan 31
+L0023,interest,2025-01-31,11042.96,N0031,Wexton Bidco GmbH Term Loan B: interest Dec 31 to Jan 31
+L0024,interest,2025-01-31,39184.89,N0032,Fenwood Topco GmbH Term Loan B: interest Oct 31 to Jan 31
+L0025,interest,2025-01-31,24639.62,N0033,Wexdale Midco GmbH Term Loan B: interest Oct 31 to Jan 31
+L0026,interest,2025-01-31,18768.05,N0034,Oststone Midco GmbH Term Loan B: interest Dec 31 to Jan 31
+L0027,interest,2025-01-31,9868.40,N0035,Ulmwick Group GmbH Term Loan B: interest Dec 31 to Jan 31
+L0028,interest,2025-01-31,9903.28,N0036,Halvale Group GmbH Term Loan B: interest Dec 31 to Jan 31
+L0029,interest,2025-01-31,5592.09,N0037,Jormore Finco GmbH Term Loan B: interest Dec 31 to Jan 31
+L0030,interest,2025-01-31,24277.60,N0038,Dalford Topco GmbH Term Loan B: interest Oct 31 to Jan 31
+L0031,interest,2025-01-31,91573.33,N0039,Calvane Finco GmbH Term Loan B: interest Oct 31 to Jan 31
+L0032,interest,2025-01-31,8155.64,N0040,Tormere Holding B.V. Term Loan B: interest Dec 31 to Jan 31
+L0033,interest,2025-01-31,19413.88,N0041,Norstead Holding B.V. Term Loan B: interest Dec 31 to Jan 31
+L0034,interest,2025-01-31,13219.01,N0042,Calton Topco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0035,interest,2025-01-31,24724.80,N0043,Wexwick Group B.V. Term Loan B: interest Oct 31 to Jan 31
+L0036,interest,2025-01-31,38439.53,N0044,Pelley Finco B.V. Term Loan B: interest Oct 31 to Jan 31
+L0037,interest,2025-01-31,5738.70,N0045,Germore Topco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0038,interest,2025-01-31,14448.68,N0046,Valwick Topco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0039,interest,2025-01-31,13588.42,N0047,Halgate Midco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0040,interest,2025-01-31,52186.14,N0048,Halridge Bidco Ltd Term Loan B: interest Oct 31 to Jan 31
+L0041,interest,2025-01-31,33291.16,N0049,Brawood Bidco Ltd Term Loan B: interest Oct 31 to Jan 31
+L0042,interest,2025-01-31,14144.70,N0050,Valholt Topco Ltd Term Loan B: interest Dec 31 to Jan 31
+L0043,interest,2025-01-31,10571.29,N0051,Ostholt Bidco Ltd Term Loan B: interest Dec 31 to Jan 31
+L0044,interest,2025-01-31,17500.05,N0052,Aurholt Group Ltd Term Loan B: interest Dec 31 to Jan 31
+L0045,interest,2025-01-31,45062.62,N0053,Marford Midco Ltd Term Loan B: interest Oct 31 to Jan 31
+L0046,interest,2025-01-31,22893.33,N0054,Rosbrook Group S.L.U. Term Loan B: interest Oct 31 to Jan 31
+L0047,interest,2025-01-31,9210.50,N0055,Belfield Bidco S.L.U. Term Loan B: interest Dec 31 to Jan 31
+L0048,interest,2025-01-31,11721.53,N0056,Elvmere Bidco S.L.U. Term Loan B: interest Dec 31 to Jan 31
+L0049,interest,2025-01-31,18011.14,N0057,Gerstead Finco S.p.A. Term Loan B: interest Dec 31 to Jan 31
+L0050,interest,2025-01-31,21903.08,N0058,Marley Group S.p.A. Term Loan B: interest Oct 31 to Jan 31
+L0051,interest,2025-01-31,18208.20,N0059,Galmark Finco S.p.A. Term Loan B: interest Oct 31 to Jan 31
+L0052,interest,2025-01-31,5775.08,N0060,Dalwood Bidco S.a r.l. Term Loan B: interest Dec 31 to Jan 31
+L0053,interest,2025-01-31,13893.70,N0061,Gerridge Finco S.a r.l. Term Loan B: interest Dec 31 to Jan 31
+L0054,interest,2025-01-31,9029.46,N0062,Pelvale Finco S.a r.l. Term Loan B: interest Dec 31 to Jan 31
+L0055,interest,2025-01-31,21903.08,N0063,Mardale Finco S.a r.l. Term Loan B: interest Oct 31 to Jan 31
+L0056,interest,2025-01-31,57291.98,N0064,Dorhaven Topco S.a r.l. Term Loan B: interest Oct 31 to Jan 31
+L0057,interest,2025-01-31,8300.31,N0065,Aurhaven Finco NV Term Loan B: interest Dec 31 to Jan 31
+L0058,interest,2025-01-31,6116.73,N0066,Kelhaven Group NV Term Loan B: interest Dec 31 to Jan 31
+L0059,interest,2025-01-31,28281.24,N0067,Jorstone Topco NV Term Loan B: interest Oct 31 to Jan 31
+L0060,interest,2025-01-31,42645.50,N0068,Dormark Midco ApS Term Loan B: interest Oct 31 to Jan 31
+L0061,interest,2025-01-31,12459.51,N0069,Braholt Group B.V. Term Loan B: interest Dec 31 to Jan 31
+L0062,interest,2025-01-31,7550.92,N0070,Yarbrook Topco GmbH Term Loan B: interest Dec 31 to Jan 31
+L0063,interest,2025-01-31,11866.20,N0071,Rosridge Holding GmbH Term Loan B: interest Dec 31 to Jan 31
+L0064,interest,2025-01-31,58670.87,N0072,Yarton Holding ApS Term Loan B: interest Oct 31 to Jan 31
+L0065,interest,2025-01-31,24277.60,N0073,Yarmore Bidco ApS Term Loan B: interest Oct 31 to Jan 31
+L0066,interest,2025-01-31,11067.08,N0074,Marvale Holding SAS Term Loan B: interest Dec 31 to Jan 31
+L0067,interest,2025-01-31,8134.76,N0075,Dalvale Finco S.p.A. Term Loan B: interest Dec 31 to Jan 31
+L0068,interest,2025-01-31,9165.51,N0076,Dorridge Holding S.L.U. Term Loan B: interest Dec 31 to Jan 31
+L0069,interest,2025-01-31,39046.48,N0077,Yarley Holding AB Term Loan B: interest Oct 31 to Jan 31
+L0070,interest,2025-01-31,52143.54,N0078,Marton Holding AB Term Loan B: interest Oct 31 to Jan 31
+L0071,interest,2025-01-31,7248.89,N0079,Bravane Topco Limited Term Loan B: interest Dec 31 to Jan 31
+L0072,interest,2025-01-31,9363.14,N0080,Ulmford Holding AB Term Loan B: interest Dec 31 to Jan 31
+L0073,interest,2025-01-31,11513.13,N0081,Wexridge Bidco Oy Term Loan B: interest Dec 31 to Jan 31
+L0074,interest,2025-01-31,36022.43,N0082,Aurford Group S.a r.l. Term Loan B: interest Oct 31 to Jan 31
+L0075,interest,2025-01-31,23127.60,N0083,Bracrest Midco SAS Term Loan B: interest Oct 31 to Jan 31
+L0076,interest,2025-01-31,10006.19,N0084,Rosgate Topco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0077,interest,2025-01-31,11866.20,N0085,Belford Holding S.p.A. Term Loan B: interest Dec 31 to Jan 31
+L0078,interest,2025-01-31,7765.55,N0086,Torgate Topco S.L.U. Term Loan B: interest Dec 31 to Jan 31
+L0079,interest,2025-01-31,31347.91,N0087,Fenridge Bidco GmbH Term Loan B: interest Oct 31 to Jan 31
+L0080,interest,2025-01-31,24298.87,N0088,Roston Bidco Ltd Term Loan B: interest Oct 31 to Jan 31
+L0081,interest,2025-01-31,8602.99,N0089,Aurstead Holding SAS Term Loan B: interest Dec 31 to Jan 31
+L0082,interest,2025-01-31,9222.56,N0090,Fenholt Midco Limited Term Loan B: interest Dec 31 to Jan 31
+L0083,interest,2025-01-31,16908.04,N0091,Zendale Midco B.V. Term Loan B: interest Dec 31 to Jan 31
+L0084,interest,2025-01-31,30048.82,N0092,Zenwood Holding ApS Term Loan B: interest Oct 31 to Jan 31
+L0085,interest,2025-01-31,20060.93,N0093,Kelgate Finco SAS Term Loan A: interest Oct 31 to Jan 31
+L0086,interest,2025-01-31,1812.22,N0094,Halcrest Bidco SAS Revolving Credit Facility: interest Dec 31 to Jan 31
+L0087,interest,2025-02-03,4402.03,N0100,Gerton Finco SAS Term Loan B: interest Jan 3 to Feb 3
+L0088,interest,2025-02-03,-2408.23,T02,Selridge Bidco SAS: delayed settlement compensation (7 days)
+L0089,principal,2025-02-03,2503841.77,T02,"Selridge Bidco SAS Term Loan B: sale of 2,500,000 at 100.250"
+L0090,principal,2025-02-03,2408.23,T02,Selridge Bidco SAS: delayed settlement compensation (7 days)
+L0091,interest,2025-02-04,-150000.00,N0018,Correction: moved to the Principal Account
+L0092,interest,2025-02-04,38546.00,N0028,Peldale Topco SAS Term Loan B: interest Oct 31 to Jan 31
+L0093,principal,2025-02-04,150000.00,N0018,Correction: moved from the Interest Account
+L0094,principal,2025-02-06,-2068958.33,T03,"Bramark Finco S.p.A. 6.25% Senior Secured Notes 2030: purchase of 2,000,000 at 101.000"
+L0095,interest,2025-02-10,-22500.00,I01,Moody's: Annual surveillance fee
+L0096,interest,2025-02-10,-18750.00,I02,Fitch: Annual surveillance fee
+L0097,interest,2025-02-12,1875.00,,PAYMENT REF MISSING
+L0098,interest,2025-02-17,97764.57,N0174,Valstead Bidco SAS Term Loan B: interest Nov 15 to Feb 17
+L0099,interest,2025-02-17,19600.99,N0175,Caldale Group B.V. Term Loan B: interest Nov 15 to Feb 17
+L0100,interest,2025-02-17,27001.64,N0176,Selcrest Group S.a r.l. Term Loan B: interest Nov 15 to Feb 17
+L0101,interest,2025-02-17,32338.98,N0177,Elvgate Bidco Limited Term Loan B: interest Nov 15 to Feb 17
+L0102,interest,2025-02-17,27783.21,N0178,Istford Midco S.p.A. Term Loan B: interest Nov 15 to Feb 17
+L0103,interest,2025-02-28,30444.45,N0191,Pelwick Midco SAS Term Loan B: interest Jan 31 to Feb 28
+L0104,interest,2025-02-28,18184.27,N0192,Gerwick Bidco SAS Term Loan B: interest Jan 31 to Feb 28
+L0105,interest,2025-02-28,10889.21,N0193,Braley Midco SAS Term Loan B: interest Jan 31 to Feb 28
+L0106,interest,2025-02-28,64749.15,N0194,Quincrest Group SAS Term Loan B: interest Nov 29 to Feb 28
+L0107,interest,2025-02-28,9696.54,N0195,Aurfield Topco SAS Term Loan B: interest Jan 31 to Feb 28
+L0108,interest,2025-02-28,13044.33,N0196,Zenstead Bidco SAS Term Loan B: interest Jan 31 to Feb 28
+L0109,interest,2025-02-28,6967.78,N0197,Falbrook Holding SAS Term Loan B: interest Jan 31 to Feb 28
+L0110,interest,2025-02-28,24353.79,N0198,Wexgate Bidco SAS Term Loan B: interest Nov 29 to Feb 28
+L0111,interest,2025-02-28,39846.69,N0199,Ulmley Bidco SAS Term Loan B: interest Nov 29 to Feb 28
+L0112,interest,2025-02-28,39846.69,N0199,Ulmley Bidco SAS Term Loan B: interest Nov 29 to Feb 28
+L0113,interest,2025-02-28,25703.10,N0200,Istmere Bidco SAS Term Loan B: interest Jan 31 to Feb 28
+L0114,interest,2025-02-28,11626.47,N0201,Wexmere Finco SAS Term Loan B: interest Jan 31 to Feb 28
+L0115,interest,2025-02-28,9852.10,N0202,Wexton Bidco GmbH Term Loan B: interest Jan 31 to Feb 28
+L0116,interest,2025-02-28,44116.58,N0203,Quinley Finco GmbH Term Loan B: interest Nov 29 to Feb 28
+L0117,interest,2025-02-28,26139.89,N0204,Marbrook Group GmbH Term Loan B: interest Nov 29 to Feb 28
+L0118,interest,2025-02-28,16722.68,N0205,Oststone Midco GmbH Term Loan B: interest Jan 31 to Feb 28
+L0119,interest,2025-02-28,8798.84,N0206,Ulmwick Group GmbH Term Loan B: interest Jan 31 to Feb 28
+L0120,interest,2025-02-28,8815.08,N0207,Halvale Group GmbH Term Loan B: interest Jan 31 to Feb 28
+L0121,interest,2025-02-28,4986.01,N0208,Jormore Finco GmbH Term Loan B: interest Jan 31 to Feb 28
+L0122,interest,2025-02-28,103208.98,N0209,Corvale Bidco GmbH Term Loan B: interest Nov 29 to Feb 28
+L0123,interest,2025-02-28,22630.89,N0210,Gerdale Holding GmbH Term Loan B: interest Nov 29 to Feb 28
+L0124,interest,2025-02-28,7259.47,N0211,Tormere Holding B.V. Term Loan B: interest Jan 31 to Feb 28
+L0125,interest,2025-02-28,17306.02,N0212,Norstead Holding B.V. Term Loan B: interest Jan 31 to Feb 28
+L0126,interest,2025-02-28,11775.56,N0213,Calton Topco B.V. Term Loan B: interest Jan 31 to Feb 28
+L0127,interest,2025-02-28,25680.87,N0214,Kelford Bidco B.V. Term Loan B: interest Nov 29 to Feb 28
+L0128,interest,2025-02-28,37194.23,N0215,Lungate Holding B.V. Term Loan B: interest Nov 29 to Feb 28
+L0129,interest,2025-02-28,5110.79,N0216,Germore Topco B.V. Term Loan B: interest Jan 31 to Feb 28
+L0130,interest,2025-02-28,12870.96,N0217,Valwick Topco B.V. Term Loan B: interest Jan 31 to Feb 28
+L0131,interest,2025-02-28,29224.04,N0218,Halwick Midco Ltd Term Loan B: interest Nov 29 to Feb 28
+L0132,interest,2025-02-28,24307.25,N0219,Brahaven Group Ltd Term Loan B: interest Nov 29 to Feb 28
+L0133,interest,2025-02-28,12611.67,N0220,Valholt Topco Ltd Term Loan B: interest Jan 31 to Feb 28
+L0134,interest,2025-02-28,9414.62,N0221,Ostholt Bidco Ltd Term Loan B: interest Jan 31 to Feb 28
+L0135,interest,2025-02-28,15596.49,N0222,Aurholt Group Ltd Term Loan B: interest Jan 31 to Feb 28
+L0136,interest,2025-02-28,24337.14,N0223,Elvley Group S.L.U. Term Loan B: interest Nov 29 to Feb 28
+L0137,interest,2025-02-28,28430.69,N0224,Rosvane Group S.L.U. Term Loan B: interest Nov 29 to Feb 28
+L0138,interest,2025-02-28,8212.25,N0225,Belfield Bidco S.L.U. Term Loan B: interest Jan 31 to Feb 28
+L0139,interest,2025-02-28,10430.64,N0226,Elvmere Bidco S.L.U. Term Loan B: interest Jan 31 to Feb 28
+L0140,interest,2025-02-28,16027.57,N0227,Gerstead Finco S.p.A. Term Loan B: interest Jan 31 to Feb 28
+L0141,interest,2025-02-28,45068.77,N0228,Normore Group S.p.A. Term Loan B: interest Nov 29 to Feb 28
+L0142,interest,2025-02-28,30358.97,N0229,Zengate Topco S.p.A. Term Loan B: interest Nov 29 to Feb 28
+L0143,interest,2025-02-28,5151.29,N0230,Dalwood Bidco S.a r.l. Term Loan B: interest Jan 31 to Feb 28
+L0144,interest,2025-02-28,12373.50,N0231,Gerridge Finco S.a r.l. Term Loan B: interest Jan 31 to Feb 28
+L0145,interest,2025-02-28,8037.27,N0232,Pelvale Finco S.a r.l. Term Loan B: interest Jan 31 to Feb 28
+L0146,interest,2025-02-28,22012.18,N0233,Elvhaven Midco S.a r.l. Term Loan B: interest Nov 29 to Feb 28
+L0147,interest,2025-02-28,57874.19,N0234,Yarcrest Midco AB Term Loan B: interest Nov 29 to Feb 28
+L0148,interest,2025-02-28,7393.96,N0235,Aurhaven Finco NV Term Loan B: interest Jan 31 to Feb 28
+L0149,interest,2025-02-28,5444.61,N0236,Kelhaven Group NV Term Loan B: interest Jan 31 to Feb 28
+L0150,interest,2025-02-28,26139.89,N0237,Halmark Midco ApS Term Loan B: interest Nov 29 to Feb 28
+L0151,interest,2025-02-28,48707.58,N0238,Rosstone Holding Oy Term Loan B: interest Nov 29 to Feb 28
+L0152,interest,2025-02-28,11093.38,N0239,Braholt Group B.V. Term Loan B: interest Jan 31 to Feb 28
+L0153,interest,2025-02-28,6724.73,N0240,Yarbrook Topco GmbH Term Loan B: interest Jan 31 to Feb 28
+L0154,interest,2025-02-28,10565.12,N0241,Rosridge Holding GmbH Term Loan B: interest Jan 31 to Feb 28
+L0155,interest,2025-02-28,30646.77,N0242,Selley Midco Limited Term Loan B: interest Nov 29 to Feb 28
+L0156,interest,2025-02-28,20587.74,N0243,Torridge Group S.p.A. Term Loan B: interest Nov 29 to Feb 28
+L0157,interest,2025-02-28,9858.61,N0244,Marvale Holding SAS Term Loan B: interest Jan 31 to Feb 28
+L0158,interest,2025-02-28,7236.80,N0245,Dalvale Finco S.p.A. Term Loan B: interest Jan 31 to Feb 28
+L0159,interest,2025-02-28,8183.06,N0246,Dorridge Holding S.L.U. Term Loan B: interest Jan 31 to Feb 28
+L0160,interest,2025-02-28,34791.13,N0247,Braridge Topco B.V. Term Loan B: interest Nov 29 to Feb 28
+L0161,interest,2025-02-28,37442.73,N0248,Galwood Bidco ApS Term Loan B: interest Nov 29 to Feb 28
+L0162,interest,2025-02-28,6455.74,N0249,Bravane Topco Limited Term Loan B: interest Jan 31 to Feb 28
+L0163,interest,2025-02-28,8338.66,N0250,Ulmford Holding AB Term Loan B: interest Jan 31 to Feb 28
+L0164,interest,2025-02-28,10265.31,N0251,Wexridge Bidco Oy Term Loan B: interest Jan 31 to Feb 28
+L0165,interest,2025-02-28,19924.20,N0252,Norridge Bidco Oy Term Loan B: interest Nov 29 to Feb 28
+L0166,interest,2025-02-28,36956.39,N0253,Gerbrook Holding Oy Term Loan B: interest Nov 29 to Feb 28
+L0167,interest,2025-02-28,8904.20,N0254,Rosgate Topco B.V. Term Loan B: interest Jan 31 to Feb 28
+L0168,interest,2025-02-28,10565.12,N0255,Belford Holding S.p.A. Term Loan B: interest Jan 31 to Feb 28
+L0169,interest,2025-02-28,6922.41,N0256,Torgate Topco S.L.U. Term Loan B: interest Jan 31 to Feb 28
+L0170,interest,2025-02-28,19737.18,N0257,Jorbrook Midco AB Term Loan B: interest Nov 29 to Feb 28
+L0171,interest,2025-02-28,34537.50,N0258,Belbrook Holding S.a r.l. Term Loan B: interest Nov 29 to Feb 28
+L0172,interest,2025-02-28,7659.71,N0259,Aurstead Holding SAS Term Loan B: interest Jan 31 to Feb 28
+L0173,interest,2025-02-28,8215.51,N0260,Fenholt Midco Limited Term Loan B: interest Jan 31 to Feb 28
+L0174,interest,2025-02-28,15061.76,N0261,Zendale Midco B.V. Term Loan B: interest Jan 31 to Feb 28
+L0175,interest,2025-02-28,1613.93,N0262,Halcrest Bidco SAS Revolving Credit Facility: interest Jan 31 to Feb 28
+L0176,revolver,2025-02-28,-400000.00,N0190,Halcrest Bidco SAS Revolving Credit Facility: drawing funded from the Revolving Reserve Account
+L0177,interest,2025-03-03,3914.94,N0266,Gerton Finco SAS Term Loan B: interest Feb 3 to Mar 3
+L0178,interest,2025-03-03,27643.12,N0268,Falfield Bidco SAS Term Loan B: interest Dec 3 to Mar 3
+L0179,interest,2025-03-05,-39846.69,N0199,Reversal of duplicate credit
+L0180,interest,2025-03-14,155.55,N0266,Interest adjustment: margin ratchet
+L0181,interest,2025-03-14,3542.01,T04,Marford Holding SAS: delayed settlement compensation (8 days)
+L0182,principal,2025-03-14,-3950000.00,T04,"Marford Holding SAS Term Loan B: purchase of 4,000,000 at 98.750"
+L0183,principal,2025-03-14,-3542.01,T04,Marford Holding SAS: delayed settlement compensation (8 days)
+L0184,interest,2025-03-17,50739.30,N0341,Wexhaven Bidco GmbH Term Loan B: interest Dec 16 to Mar 17
+L0185,interest,2025-03-17,30189.38,N0342,Tormore Group AB Term Loan B: interest Dec 16 to Mar 17
+L0186,interest,2025-03-17,29345.68,N0343,Marcrest Finco S.p.A. Term Loan B: interest Dec 16 to Mar 17
+L0187,interest,2025-03-17,62500.00,N0344,Bramark Finco S.p.A. 6.25% Senior Secured Notes 2030: interest Sep 15 to Mar 15
+L0188,interest,2025-03-17,-48958.33,PAI-T03,Bramark Finco S.p.A.: Purchased Accrued Interest in the coupon
+L0189,principal,2025-03-17,48958.33,PAI-T03,Bramark Finco S.p.A.: Purchased Accrued Interest in the coupon
+L0190,interest,2025-03-31,32728.75,N0355,Pelwick Midco SAS Term Loan B: interest Feb 28 to Mar 31
+L0191,interest,2025-03-31,19635.77,N0356,Gerwick Bidco SAS Term Loan B: interest Feb 28 to Mar 31
+L0192,interest,2025-03-31,11719.36,N0357,Braley Midco SAS Term Loan B: interest Feb 28 to Mar 31
+L0193,interest,2025-03-31,36316.80,N0358,Istmore Bidco SAS Term Loan B: interest Dec 31 to Mar 31
+L0194,interest,2025-03-31,10479.03,N0359,Aurfield Topco SAS Term Loan B: interest Feb 28 to Mar 31
+L0195,interest,2025-03-31,13083.05,N0360,Zenstead Bidco SAS Term Loan B: interest Feb 28 to Mar 31
+L0196,interest,2025-03-31,7514.00,N0361,Falbrook Holding SAS Term Loan B: interest Feb 28 to Mar 31
+L0197,interest,2025-03-31,18179.61,N0362,Selridge Bidco SAS Term Loan B: interest Dec 31 to Mar 31
+L0198,interest,2025-03-31,23454.90,N0363,Halcrest Bidco SAS Term Loan B: interest Dec 31 to Mar 31
+L0199,interest,2025-03-31,27631.65,N0364,Istmere Bidco SAS Term Loan B: interest Feb 28 to Mar 31
+L0200,interest,2025-03-31,12543.62,N0365,Wexmere Finco SAS Term Loan B: interest Feb 28 to Mar 31
+L0201,interest,2025-03-31,10651.26,N0366,Wexton Bidco GmbH Term Loan B: interest Feb 28 to Mar 31
+L0202,interest,2025-03-31,18679.44,N0367,Oststone Midco GmbH Term Loan B: interest Feb 28 to Mar 31
+L0203,interest,2025-03-31,16505.30,N0368,Falstone Midco GmbH Term Loan B: interest Dec 31 to Mar 31
+L0204,interest,2025-03-31,9501.18,N0369,Ulmwick Group GmbH Term Loan B: interest Feb 28 to Mar 31
+L0205,interest,2025-03-31,9487.10,N0370,Halvale Group GmbH Term Loan B: interest Feb 28 to Mar 31
+L0206,interest,2025-03-31,5384.00,N0371,Jormore Finco GmbH Term Loan B: interest Feb 28 to Mar 31
+L0207,interest,2025-03-31,37760.60,N0372,Ulmholt Holding GmbH Term Loan B: interest Dec 31 to Mar 31
+L0208,interest,2025-03-31,54009.60,N0373,Elvton Bidco GmbH Term Loan B: interest Dec 31 to Mar 31
+L0209,interest,2025-03-31,7812.90,N0374,Tormere Holding B.V. Term Loan B: interest Feb 28 to Mar 31
+L0210,interest,2025-03-31,16096.10,N0375,Norstead Holding B.V. Term Loan B: interest Feb 28 to Mar 31
+L0211,interest,2025-03-31,12692.66,N0376,Calton Topco B.V. Term Loan B: interest Feb 28 to Mar 31
+L0212,interest,2025-03-31,92854.13,N0377,Istvane Group B.V. Term Loan B: interest Dec 31 to Mar 31
+L0213,interest,2025-03-31,21417.60,N0378,Lunton Finco B.V. Term Loan B: interest Dec 31 to Mar 31
+L0214,interest,2025-03-31,5506.13,N0379,Germore Topco B.V. Term Loan B: interest Feb 28 to Mar 31
+L0215,interest,2025-03-31,12355.66,N0380,Valwick Topco B.V. Term Loan B: interest Feb 28 to Mar 31
+L0216,interest,2025-03-31,13618.35,N0381,Valholt Topco Ltd Term Loan B: interest Feb 28 to Mar 31
+L0217,interest,2025-03-31,10142.87,N0382,Ostholt Bidco Ltd Term Loan B: interest Feb 28 to Mar 31
+L0218,interest,2025-03-31,15642.78,N0383,Aurholt Group Ltd Term Loan B: interest Feb 28 to Mar 31
+L0219,interest,2025-03-31,16749.00,N0384,Dalton Topco S.L.U. Term Loan B: interest Dec 31 to Mar 31
+L0220,interest,2025-03-31,91420.40,N0385,Gervane Topco S.L.U. Term Loan B: interest Dec 31 to Mar 31
+L0221,interest,2025-03-31,8867.77,N0386,Belfield Bidco S.L.U. Term Loan B: interest Feb 28 to Mar 31
+L0222,interest,2025-03-31,11219.66,N0387,Elvmere Bidco S.L.U. Term Loan B: interest Feb 28 to Mar 31
+L0223,interest,2025-03-31,17239.97,N0388,Gerstead Finco S.p.A. Term Loan B: interest Feb 28 to Mar 31
+L0224,interest,2025-03-31,77629.83,N0389,Jorwick Midco S.p.A. Term Loan B: interest Dec 31 to Mar 31
+L0225,interest,2025-03-31,38179.20,N0390,Dalstead Topco S.p.A. Term Loan B: interest Dec 31 to Mar 31
+L0226,interest,2025-03-31,5566.99,N0391,Dalwood Bidco S.a r.l. Term Loan B: interest Feb 28 to Mar 31
+L0227,interest,2025-03-31,13330.62,N0392,Gerridge Finco S.a r.l. Term Loan B: interest Feb 28 to Mar 31
+L0228,interest,2025-03-31,8650.00,N0393,Pelvale Finco S.a r.l. Term Loan B: interest Feb 28 to Mar 31
+L0229,interest,2025-03-31,27461.20,N0394,Wexwood Bidco AB Term Loan B: interest Dec 31 to Mar 31
+L0230,interest,2025-03-31,43310.25,N0395,Yarford Finco AB Term Loan B: interest Dec 31 to Mar 31
+L0231,interest,2025-03-31,70652.75,N0396,Calcrest Midco AB Term Loan B: interest Dec 31 to Mar 31
+L0232,interest,2025-03-31,7969.81,N0397,Aurhaven Finco NV Term Loan B: interest Feb 28 to Mar 31
+L0233,interest,2025-03-31,5859.68,N0398,Kelhaven Group NV Term Loan B: interest Feb 28 to Mar 31
+L0234,interest,2025-03-31,37085.20,N0399,Torstead Bidco Oy Term Loan B: interest Dec 31 to Mar 31
+L0235,interest,2025-03-31,23098.80,N0400,Fenmore Holding Limited Term Loan B: interest Dec 31 to Mar 31
+L0236,interest,2025-03-31,11945.40,N0401,Braholt Group B.V. Term Loan B: interest Feb 28 to Mar 31
+L0237,interest,2025-03-31,7244.90,N0402,Yarbrook Topco GmbH Term Loan B: interest Feb 28 to Mar 31
+L0238,interest,2025-03-31,11376.57,N0403,Rosridge Holding GmbH Term Loan B: interest Feb 28 to Mar 31
+L0239,interest,2025-03-31,41079.15,N0404,Selstone Topco S.a r.l. Term Loan B: interest Dec 31 to Mar 31
+L0240,interest,2025-03-31,14502.28,N0405,Gerford Midco Oy Term Loan B: interest Dec 31 to Mar 31
+L0241,interest,2025-03-31,10626.41,N0406,Marvale Holding SAS Term Loan B: interest Feb 28 to Mar 31
+L0242,interest,2025-03-31,7779.78,N0407,Dalvale Finco S.p.A. Term Loan B: interest Feb 28 to Mar 31
+L0243,interest,2025-03-31,8859.49,N0408,Dorridge Holding S.L.U. Term Loan B: interest Feb 28 to Mar 31
+L0244,interest,2025-03-31,53743.73,N0409,Quinton Midco B.V. Term Loan B: interest Dec 31 to Mar 31
+L0245,interest,2025-03-31,29023.20,N0410,Pelcrest Bidco ApS Term Loan B: interest Dec 31 to Mar 31
+L0246,interest,2025-03-31,6955.11,N0411,Bravane Topco Limited Term Loan B: interest Feb 28 to Mar 31
+L0247,interest,2025-03-31,8983.68,N0412,Ulmford Holding AB Term Loan B: interest Feb 28 to Mar 31
+L0248,interest,2025-03-31,11084.71,N0413,Wexridge Bidco Oy Term Loan B: interest Feb 28 to Mar 31
+L0249,interest,2025-03-31,34976.08,N0414,Quinwick Midco Ltd Term Loan B: interest Dec 31 to Mar 31
+L0250,interest,2025-03-31,41382.33,N0415,Ostdale Topco S.L.U. Term Loan B: interest Dec 31 to Mar 31
+L0251,interest,2025-03-31,9577.76,N0416,Rosgate Topco B.V. Term Loan B: interest Feb 28 to Mar 31
+L0252,interest,2025-03-31,11376.57,N0417,Belford Holding S.p.A. Term Loan B: interest Feb 28 to Mar 31
+L0253,interest,2025-03-31,7471.78,N0418,Torgate Topco S.L.U. Term Loan B: interest Feb 28 to Mar 31
+L0254,interest,2025-03-31,34976.08,N0419,Gerwood Finco S.p.A. Term Loan B: interest Dec 31 to Mar 31
+L0255,interest,2025-03-31,36485.40,N0420,Fenstead Group B.V. Term Loan B: interest Dec 31 to Mar 31
+L0256,interest,2025-03-31,8248.01,N0421,Aurstead Holding SAS Term Loan B: interest Feb 28 to Mar 31
+L0257,interest,2025-03-31,8855.34,N0422,Fenholt Midco Limited Term Loan B: interest Feb 28 to Mar 31
+L0258,interest,2025-03-31,14458.76,N0423,Zendale Midco B.V. Term Loan B: interest Feb 28 to Mar 31
+L0259,interest,2025-03-31,12399.20,N0424,Wexgate Bidco SAS Term Loan A: interest Dec 31 to Mar 31
+L0260,interest,2025-03-31,4057.15,N0427,Halcrest Bidco SAS Revolving Credit Facility: interest Feb 28 to Mar 31
+L0261,interest,2025-03-31,38474.65,N0428,Corwood Bidco GmbH Term Loan B: interest Dec 31 to Mar 31
+L0262,interest,2025-03-31,12005.31,N0429,Marford Holding SAS Term Loan B: interest Feb 28 to Mar 31
+L0263,principal,2025-03-31,3500000.00,N0354,Calcrest Midco AB Term Loan B: voluntary prepayment in full at par
+L0264,interest,2025-04-02,2029.20,N0426,Halcrest Bidco SAS Revolving Credit Facility: commitment fee
+L0265,interest,2025-04-03,4378.41,N0502,Gerton Finco SAS Term Loan B: interest Mar 3 to Apr 3

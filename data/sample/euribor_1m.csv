@@ -1,0 +1,19 @@
+KEY,FREQ,TIME_PERIOD,OBS_VALUE,OBS_STATUS,TITLE,UNIT
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-01,3.869,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-02,3.8684762,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-03,3.85295,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-04,3.8525238,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-05,3.8159091,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-06,3.6347,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-07,3.6175217,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-08,3.5967273,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-09,3.4380952,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-10,3.2054783,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-11,3.0664286,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2024-12,2.89005,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-01,2.7918636,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-02,2.60575,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-03,2.401,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-04,2.24265,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-05,2.0939048,A,"Euribor 1-month - Historical close, average of observations through period",PCPA
+FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA,M,2025-06,1.9285238,A,"Euribor 1-month - Historical close, average of observations through period",PCPA

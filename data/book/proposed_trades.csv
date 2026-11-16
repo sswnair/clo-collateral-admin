@@ -1,0 +1,5 @@
+proposal,side,position_id,par,price,obligor,facility,margin,moodys_dpr,fitch_rating,fitch_industry,moodys_industry,country,maturity
+1,sell,P069,4600000.0,0.995,,,,,,,,,
+1,buy,Q01,4600000.0,0.9975,Proposed borrower Bidco SAS,Term Loan B,0.0425,B2,B,Computers & Electronics,High Tech Industries,France,2031-12-31
+2,sell,P021,5150000.0,1.0,,,,,,,,,
+2,buy,Q01,5150000.0,0.9975,Proposed borrower Bidco SAS,Term Loan B,0.0425,B2,B,Computers & Electronics,High Tech Industries,France,2031-12-31

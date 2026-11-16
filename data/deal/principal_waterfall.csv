@@ -1,0 +1,25 @@
+clause,item,action,class,page
+A,Unpaid amounts at interest clauses A to J,shortfall,A-J,176
+B,Class A/B Coverage Tests cure,cure,A/B,176
+C,Class C interest if the Controlling Class,shortfall_if_controlling,L,176
+D,Class C Deferred Interest if the Controlling Class,shortfall_if_controlling,M,176
+E,Class C Coverage Tests cure,cure,C,176
+F,Class D interest if the Controlling Class,shortfall_if_controlling,O,176
+G,Class D Deferred Interest if the Controlling Class,shortfall_if_controlling,P,176
+H,Class D Coverage Tests cure,cure,D,177
+I,Class E interest if the Controlling Class,shortfall_if_controlling,R,177
+J,Class E Deferred Interest if the Controlling Class,shortfall_if_controlling,S,177
+K,Class E Par Value Test cure,cure,E,177
+L,Class F interest if the Controlling Class,shortfall_if_controlling,U,177
+M,Class F Deferred Interest if the Controlling Class,shortfall_if_controlling,V,177
+N,Class F Par Value Test cure after the Reinvestment Period,cure,F,177
+O,Effective Date Rating Event,not_applicable,,177
+P,Special Redemption Amount,not_applicable,,177
+Q,Reinvestment during the Reinvestment Period,reinvest,,177
+R,Reinvestment after the Reinvestment Period,not_applicable,,177
+S,Redemption in the Note Payment Sequence after the Reinvestment Period,not_applicable,,177
+T,Unpaid amounts at interest clauses Z to DD,shortfall,Z-DD,178
+U,Contribution Amounts,not_applicable,,178
+V,Investment Manager Advances,not_applicable,,178
+W,Subordinated Notes until the IRR threshold,sub_to_threshold,,178
+X,Incentive fee and the rest to the Subordinated Notes,incentive_split,,178

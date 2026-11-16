@@ -1,0 +1,9 @@
+test,kind,classes,required,cure_clause,applies,page
+A/B,par_value,A B,1.3085,K,always,297
+C,par_value,A B C,1.2174,N,always,297
+D,par_value,A B C D,1.1430,Q,always,297
+E,par_value,A B C D E,1.0786,T,always,297
+F,par_value,A B C D E F,1.0589,W,after_reinvestment_period,297
+A/B,interest_coverage,A B,1.2000,K,from_second_payment_date,297
+C,interest_coverage,A B C,1.1000,N,from_second_payment_date,297
+D,interest_coverage,A B C D,1.0500,Q,from_second_payment_date,297

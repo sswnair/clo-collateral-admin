@@ -1,0 +1,11 @@
+break_id,category,account,ref,value_date,amount,status,what
+B01,timing,interest,N0028,2025-01-31,-38546.00,cleared,Agent paid one business day late
+B02,misallocation,interest,N0018,2025-01-31,150000.00,cleared,Repayment credited to the Interest Account
+B03,unidentified,interest,N0173,2025-01-29,7500.00,cleared,Consent fee received before the notice
+B04,unidentified,interest,,2025-02-12,1875.00,open,Receipt with no reference
+B05,duplicate,interest,N0199,2025-02-28,39846.69,cleared,Payment posted twice
+B06,short payment,interest,N0266,2025-03-03,-155.55,cleared,Agent missed the margin ratchet
+B07,short payment,interest,N0268,2025-03-03,-383.93,open,Agent used Actual/365
+B08,short payment,principal,T04,2025-03-14,-3542.01,open,Seller did not net delayed compensation
+B09,timing,interest,N0426,2025-03-31,-2029.20,cleared,Agent paid two business days late
+B10,timing,principal,N0425,2025-03-31,-100000.00,open,Repayment not received

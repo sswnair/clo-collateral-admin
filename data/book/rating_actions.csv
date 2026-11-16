@@ -1,0 +1,3 @@
+date,obligor_id,moodys_dpr,moodys_rating,fitch_rating,reason
+2025-02-18,O002,Caa2,Caa2,CCC,Downgraded by Moody's and Fitch on weak results and tight liquidity
+2025-03-04,O053,Ca,Ca,C,Downgraded after the missed interest payment

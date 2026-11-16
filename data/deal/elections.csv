@@ -1,0 +1,7 @@
+key,value,description
+moodys_min_was,0.0430,Moody's Test Matrix row elected by the Investment Manager
+moodys_min_diversity,40,Moody's Test Matrix column elected by the Investment Manager
+recovery_adjustment_to,warf,share of the Moody's Weighted Average Recovery Adjustment applied to the WARF test (all of it)
+fitch_matrix,A,Fitch Test Matrix in use
+fitch_min_was,0.0430,Fitch Test Matrix row elected
+fitch_max_warf,26,Fitch Test Matrix column elected

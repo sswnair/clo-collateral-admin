@@ -1,0 +1,34 @@
+key,value,description,page
+issue_date,2023-03-29,Issue Date,145
+non_call_end,2025-03-29,end of the Non-Call Period,147
+reinvestment_period_end,2027-10-05,end of the Due Period before the October 2027 Payment Date,157
+maturity_date,2037-04-15,Maturity Date,146
+target_par,300000000,Target Par Amount,163
+payment_months,1 4 7 10,Payment Dates fall on the 15th of these months,150
+payment_day,15,,150
+determination_lag,8,Due Periods end on the eighth Business Day before each Payment Date,132
+note_fixing_lag,2,EURIBOR on the Notes is set two Business Days before each Interest Period,143
+note_euribor_floor,0,EURIBOR on the Rated Notes is treated as zero if negative,1
+issuer_fee,250,Issuer Fee on each Payment Date,145
+issuer_fee_annual_cap,1000,,145
+senior_expenses_cap_fixed,300000,Senior Expenses Cap fixed part per year (30/360),161
+senior_expenses_cap_rate,0.00025,Senior Expenses Cap share of the Aggregate Collateral Balance per year (Actual/360),161
+senior_expenses_cap_lookback,3,unused cap from the last three Payment Dates carries forward,161
+expense_reserve_fixed,125000,Ongoing Expense Reserve Ceiling fixed part,149
+expense_reserve_rate,0.000125,Ongoing Expense Reserve Ceiling share of the Aggregate Collateral Balance,149
+senior_im_fee,0.0015,Senior Investment Management Fee per year (Actual/360),161
+sub_im_fee,0.0035,Subordinated Investment Management Fee per year (Actual/360),162
+incentive_fee_irr,0.12,Incentive Investment Management Fee IRR Threshold,141
+incentive_fee_share,0.20,Incentive Investment Management Fee share of remaining proceeds,175
+caa_ccc_limit,0.075,Caa/CCC Excess threshold as a share of the Aggregate Collateral Balance,119
+reinvestment_test,1.0589,Reinvestment Test: minimum Class F Par Value Ratio,297
+reinvestment_diversion,0.50,Required Diversion Amount: share of remaining Interest Proceeds,174
+event_of_default_ratio,1.025,Event of Default: Aggregate Collateral Balance over the Class A Notes,221
+issue_date_class_f_pv,1.0989,Issue Date Class F Par Value Ratio,145
+wal_reference_date,2031-09-29,Weighted Average Life Test reference date,291
+max_negative_principal,0.05,largest negative Principal Account balance after a purchase as a share of Target Par,305
+moodys_warf_cap,3350,highest Moody's Maximum WARF the matrix and adjustment can give,280
+moodys_warr_base,0.45,Moody's Minimum Weighted Average Recovery Rate before adjustment,282
+moodys_warr_floor,0.35,lowest Moody's Minimum Weighted Average Recovery Rate,282
+moodys_recovery_cap,0.60,highest Weighted Average Moody's Recovery Rate used in the adjustment,282
+reference_fixed_coupon,0.045,Reference Weighted Average Fixed Coupon,285

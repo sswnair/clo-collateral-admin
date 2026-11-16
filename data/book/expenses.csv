@@ -1,0 +1,15 @@
+invoice_id,invoice_date,paid_date,payee,kind,amount,description
+I01,2025-02-07,2025-02-10,Moody's,admin_b,22500.0,Annual surveillance fee
+I02,2025-02-07,2025-02-10,Fitch,admin_b,18750.0,Annual surveillance fee
+I03,2025-04-03,,Trustee,trustee,3125.0,Quarterly trustee fee
+I04,2025-04-03,,Collateral administrator,admin_a,24500.0,Quarterly fee
+I05,2025-04-03,,Account bank and custodian,admin_a,4250.0,Quarterly fee
+I06,2025-04-03,,Paying agent and registrar,admin_a,2100.0,Quarterly fee
+I07,2025-04-03,,Euronext Dublin,admin_a,1150.0,Listing fee
+I08,2025-04-03,,Corporate services provider,admin_a,7800.0,Quarterly fee
+I09,2025-04-03,,Auditors,admin_b,16500.0,Interim audit work
+I10,2025-04-03,,Legal counsel,admin_b,38000.0,Advice on the default and the amendment
+I11,2025-04-03,,Investment manager,admin_b,3400.0,Expenses recharged
+I12,2025-04-03,,Tax data provider,admin_b,2500.0,Noteholder tax reporting
+I13,2025-04-03,,Reporting agent,admin_c,3800.0,Securitisation Regulation reporting
+I14,2025-04-03,,Irish Revenue,tax,11875.0,Corporation tax

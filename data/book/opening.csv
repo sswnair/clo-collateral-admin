@@ -1,0 +1,9 @@
+key,value,description
+as_of,2025-01-03,Close of the Due Period before this one
+interest_account,5412388.40,Interest Proceeds for the 15 January 2025 Payment Date
+principal_account,6500000.00,Principal Proceeds held for reinvestment
+revolver_account,700000.00,Revolving Reserve Account: the undrawn commitment
+expense_reserve,96000.00,Expense Reserve Account
+unused_cap_2024_07_15,18400.00,Senior Expenses Cap not used on that Payment Date
+unused_cap_2024_10_15,9950.00,
+unused_cap_2025_01_15,21300.00,

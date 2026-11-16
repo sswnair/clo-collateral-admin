@@ -1,0 +1,35 @@
+clause,item,action,class,page
+A,Issuer Fee and taxes,issuer_fee_and_taxes,,171
+B,Trustee Fees and Expenses up to the Senior Expenses Cap,trustee_capped,,171
+C,Administrative Expenses up to the rest of the cap,admin_capped,,172
+D,Expense Reserve Account,expense_reserve,,172
+E,Scheduled hedge payments,hedge,,172
+F,Senior Investment Management Fee,senior_im_fee,,172
+G,Hedge termination payments,hedge,,172
+H,Hedge replacement payments,hedge,,172
+I,Class A interest,interest,A,172
+J,Class B interest,interest,B,173
+K,Class A/B Coverage Tests cure,cure,A/B,173
+L,Class C interest,interest,C,173
+M,Class C Deferred Interest,deferred_interest,C,173
+N,Class C Coverage Tests cure,cure,C,173
+O,Class D interest,interest,D,173
+P,Class D Deferred Interest,deferred_interest,D,173
+Q,Class D Coverage Tests cure,cure,D,173
+R,Class E interest,interest,E,173
+S,Class E Deferred Interest,deferred_interest,E,173
+T,Class E Par Value Test cure,cure,E,173
+U,Class F interest,interest,F,173
+V,Class F Deferred Interest,deferred_interest,F,173
+W,Class F Par Value Test cure after the Reinvestment Period,cure,F,174
+X,Effective Date Rating Event,not_applicable,,174
+Y,Reinvestment Test diversion,reinvestment_diversion,,174
+Z,Trustee Fees and Expenses over the cap,trustee_uncapped,,174
+AA,Administrative Expenses over the cap,admin_uncapped,,174
+BB,Subordinated Investment Management Fee,sub_im_fee,,174
+CC,Deferred investment management fees,not_applicable,,175
+DD,Defaulted hedge termination payments,hedge,,175
+EE,Deferred incentive fee,not_applicable,,175
+FF,Investment Manager Advances and Collateral Enhancement Account,not_applicable,,175
+GG,Subordinated Notes until the IRR threshold,sub_to_threshold,,175
+HH,Incentive fee and the rest to the Subordinated Notes,incentive_split,,175

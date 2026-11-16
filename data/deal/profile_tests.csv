@@ -1,0 +1,24 @@
+code,test,measure,kind,limit,rounding,page
+a,Senior Secured Loans and Bonds (cash counts),senior_secured_with_cash,min,0.900,up,274
+b,Senior Secured Loans,senior_secured_loans,min,0.700,up,274
+c,"Unsecured Loans, Second Lien Loans and High Yield Bonds",unsecured_second_lien_hy,max,0.100,down,274
+d,Largest single Obligor,largest_obligor,max,0.030,down,274
+d,Fourth largest Obligor and below,fourth_obligor,max,0.025,down,274
+e,"Largest Obligor of Unsecured, Second Lien and High Yield",largest_unsecured_obligor,max,0.015,down,274
+f,Non-Euro Obligations,non_euro,max,0.200,down,274
+g,Participations,participations,max,0.050,down,274
+h,Discount Obligations,discount,max,0.250,down,274
+i,Current Pay Obligations,current_pay,max,0.025,down,275
+j,Annual Pay Obligations,annual_pay,max,0.025,down,275
+k,Revolving and Delayed Drawdown Obligations,revolving,max,0.050,down,275
+l,Fitch CCC Obligations,fitch_ccc,max,0.075,down,275
+m,Moody's Caa Obligations,moodys_caa,max,0.075,down,275
+n,Corporate Rescue Loans,corporate_rescue,max,0.050,down,275
+o,Fixed Rate Portfolio Assets,fixed_rate,max,0.050,down,275
+t,Largest Fitch industry,fitch_industry_1,max,0.175,down,275
+t,Second largest Fitch industry,fitch_industry_2,max,0.150,down,275
+t,Three largest Fitch industries,fitch_industry_top3,max,0.400,down,275
+u,Cov-Lite Loans,cov_lite,max,0.300,down,275
+x,Bridge Loans,bridge,max,0.050,down,276
+z,Credit Estimate and Private Rating Obligations,credit_estimate,max,0.150,down,276
+Fitch matrix,Ten largest Obligors,top10_obligors,max,0.200,down,287
