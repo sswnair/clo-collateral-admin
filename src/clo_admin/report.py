@@ -189,8 +189,13 @@ def coverage_chart(cov: pd.DataFrame) -> str:
                      f'class="req" style="stroke:var({color})"/>')
         parts.append(f'<text x="{x(row["ratio"]) + 6:.1f}" y="{y + row_h / 2 + 4:.1f}" class="value">{pct(row["ratio"])}</text>')
     parts.append("</svg>")
-    return "\n".join(parts) + ('<div class="legend-row"><span class="key"><i class="sq" style="--c:var(--bar)"></i>Ratio</span>'
-                               '<span class="key"><i style="--c:var(--ink)"></i>Required level</span></div>')
+    passed = rows["passed"].astype(bool)
+    keys = ['<span class="key"><i class="sq" style="--c:var(--bar)"></i>Ratio</span>']
+    if passed.any():
+        keys.append('<span class="key"><i style="--c:var(--pos)"></i>Required level, passed</span>')
+    if not passed.all():
+        keys.append('<span class="key"><i style="--c:var(--neg)"></i>Required level, failed</span>')
+    return "\n".join(parts) + f'<div class="legend-row">{"".join(keys)}</div>'
 
 
 def uses_chart(groups: list[tuple[str, float, float, str]], chart_id: str) -> str:
