@@ -3,6 +3,7 @@
     clo-admin download          fetch EURIBOR from the ECB into data/cache
     clo-admin run               run the quarter and write output/report.html
     clo-admin run --sample      the same, on the EURIBOR rows kept in data/sample
+    clo-admin trustee           read BNY's Payment Date Report and check its figures
 """
 
 from __future__ import annotations
@@ -46,6 +47,25 @@ def cmd_run(args) -> int:
     return EXIT_OK
 
 
+def cmd_trustee(args) -> int:
+    from . import trustee
+    from .ratings import load_tables
+    from .terms import load_deal
+
+    if args.pdf:
+        path, source = args.pdf, args.pdf.name
+    else:
+        source = args.url or trustee.REPORT_URL
+        path = trustee.download(source, args.cache, refresh=args.refresh)
+    report = trustee.read_report(path)
+    frame = trustee.check(report, load_deal(), load_tables())
+    summary = trustee.summary(report, frame, source)
+    paths = trustee.write_outputs(frame, summary, args.out)
+    print(trustee.describe(summary))
+    print(f"\nWrote {paths['csv']} and {paths['json']}")
+    return EXIT_OK
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="clo-admin", description=__doc__.splitlines()[0])
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -63,6 +83,14 @@ def main(argv=None) -> int:
     rn.add_argument("--out", type=pathlib.Path, default=pathlib.Path("output"), help="where the report and CSV files go (default output)")
     rn.add_argument("--refresh", action="store_true", help="download EURIBOR again first")
     rn.set_defaults(func=cmd_run)
+
+    tr = sub.add_parser("trustee", help="read BNY's Payment Date Report and check its figures (needs .[report])")
+    tr.add_argument("--pdf", type=pathlib.Path, help="a report already on disk, instead of downloading one")
+    tr.add_argument("--url", help="where to download the report from (default: the April 2025 Payment Date Report)")
+    tr.add_argument("--cache", type=pathlib.Path, default=pathlib.Path("data/cache"), help=cache_help)
+    tr.add_argument("--out", type=pathlib.Path, default=pathlib.Path("output"), help="where the CSV and JSON go (default output)")
+    tr.add_argument("--refresh", action="store_true", help="download the report again")
+    tr.set_defaults(func=cmd_trustee)
 
     args = parser.parse_args(argv)
     try:

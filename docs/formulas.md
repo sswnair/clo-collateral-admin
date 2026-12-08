@@ -172,3 +172,20 @@ A purchase during the Reinvestment Period is allowed if, after it:
 ## Stress
 
 The weakest 7.5% of the portfolio by par (every Caa loan, then the lowest-priced B3 loans) is marked as defaulted at a price of 40 on the Determination Date, with Moody's Ca and Fitch C ratings. Interest already received is unchanged. The tests and the waterfall are then run again.
+
+## Checking BNY's Payment Date Report (trustee.py)
+
+`clo-admin trustee` takes the real portfolio from the report's asset tables and works BNY's figures out again with the functions above.
+
+    obligor         the asset description up to " - ", lowercased (135 asset lines, 125 obligors on April 3, 2025)
+    loans           assets with a loan type in Asset Information I; bonds have none
+    fixed rate      Interest Accrual Detail rows with no base index and a rate, which is the coupon
+    undrawn         rows with no base index and a zero rate; they stay in the floating par with no spread,
+                    as BNY shows an Aggregate Unfunded Spread of zero
+    excess spread   the Notes' EURIBOR the report prints (2.785%) x (Aggregate Principal Balance - EUR 300m)
+    average life    days from the Determination Date to maturity / 365, to 0.01, with loans taken as bullets
+    masked values   the public report prints "***" for confidential credit estimates and private ratings; a measure
+                    that needs one is worked out over the assets that show it, and the par left out is reported
+    agreement       the recomputed figure, rounded half up to the decimals BNY prints, equals BNY's figure
+
+The tables are joined on security ID and principal balance, because they do not always list the assets in the same order. The Interest Accrual Detail must add up to the Aggregate Principal Balance, and every rating must be on the Moody's or Fitch scale, or the reader stops.

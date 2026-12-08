@@ -1,8 +1,9 @@
 """EURIBOR from the European Central Bank, and the interest built on it.
 
-This is the only module that touches the network. The ECB publishes monthly
-averages of the daily EURIBOR fixings (series FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
-and EURIBOR3MD_.HSTA). Daily fixings are licensed by EMMI, so a loan's rate
+This is the only module that touches the network; trustee.py downloads BNY's
+report through fetch() below. The ECB publishes monthly averages of the daily
+EURIBOR fixings (series FM.M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA and
+EURIBOR3MD_.HSTA). Daily fixings are licensed by EMMI, so a loan's rate
 for an interest period uses the monthly average for the month in which its
 rate was fixed. The Notes use the fixing in the trustee's report.
 
@@ -42,11 +43,11 @@ def _ssl_context() -> ssl.SSLContext:
     return ssl.create_default_context(cafile=certifi.where())
 
 
-def fetch(url: str, path: pathlib.Path, refresh: bool = False) -> bytes:
+def fetch(url: str, path: pathlib.Path, refresh: bool = False, accept: str = "text/csv") -> bytes:
     """The bytes at url, saved to path the first time and read from there after."""
     if path.exists() and not refresh:
         return path.read_bytes()
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/csv"})
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
     with urllib.request.urlopen(request, timeout=60, context=_ssl_context()) as response:
         body = response.read()
     path.parent.mkdir(parents=True, exist_ok=True)

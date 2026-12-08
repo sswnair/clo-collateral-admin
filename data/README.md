@@ -18,7 +18,7 @@ Page numbers are the circular's printed pages.
 | note_rates.csv | The Notes' EURIBOR for the Interest Period to April 15, 2025 | trustee's report, see below |
 | holidays.csv | T2, London and Dublin holidays for 2024 and 2025 | ECB, GOV.UK, citizensinformation.ie |
 
-The elected cases and the Notes' EURIBOR come from the Payment Date Report for April 15, 2025 (determination date April 3, 2025), prepared by The Bank of New York Mellon SA/NV, Dublin Branch as Collateral Administrator and filed with Euronext Dublin. Nothing else is taken from it.
+The elected cases and the Notes' EURIBOR come from the Payment Date Report for April 15, 2025 (determination date April 3, 2025), prepared by The Bank of New York Mellon SA/NV, Dublin Branch as Collateral Administrator and filed with Euronext Dublin. Nothing else from it is stored in the repository; `clo-admin trustee` reads the rest when it runs (see cache/ below).
 
 ## reference/ (tables printed in the circular)
 
@@ -38,3 +38,7 @@ The elected cases and the Notes' EURIBOR come from the Payment Date Report for A
 ## book/ (made up)
 
 Everything in `book/` is invented and written by `scripts/make_book.py`: the borrowers and their loans (`positions.csv`), month-end prices (`prices.csv`), scheduled amortization (`amortization.csv`), agent notices (`notices.csv`), trades (`trades.csv`), rating actions (`rating_actions.csv`), invoices (`expenses.csv`), opening balances and unused cap (`opening.csv`), past payments to the Subordinated Notes (`sub_distributions.csv`), the bank statement (`statement.csv`), two proposed trades (`proposed_trades.csv`) and the list of errors planted in the statement (`planted_breaks.csv`). The book is built to match the real portfolio's totals in the trustee's report: par, rating mix, spread, industry and obligor concentration. It uses none of its assets, prices or ratings.
+
+## cache/ (downloads, ignored by git)
+
+`clo-admin download` saves the ECB's EURIBOR series in `cache/ecb/`. `clo-admin trustee` saves BNY's Payment Date Report in `cache/trustee/` and reads the real portfolio from it: Asset Information I and II, the Ratings and Recovery Detail and the Interest Accrual Detail. The asset rows stay in memory; `trustee_check.csv` and `trustee_check.json` hold totals only.

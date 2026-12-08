@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/sswnair/clo-collateral-admin/actions/workflows/tests.yml/badge.svg)](https://github.com/sswnair/clo-collateral-admin/actions/workflows/tests.yml)
 
-Does for one quarter what a CLO's collateral administrator does: reconciles the cash, runs the deal's tests and works out the Payment Date waterfall. The rules are those of Bosphorus CLO VIII DAC, a €300m European CLO, transcribed from its offering circular with page references. EURIBOR is real, from the European Central Bank. The portfolio, agent notices, trades and bank statement are made up.
+Does for one quarter what a CLO's collateral administrator does: reconciles the cash, runs the deal's tests and works out the Payment Date waterfall. The rules are those of Bosphorus CLO VIII DAC, a €300m European CLO, transcribed from its offering circular with page references. EURIBOR is real, from the European Central Bank. The portfolio, agent notices, trades and bank statement are made up. A second command reads the real portfolio from BNY's trustee report when it runs and checks BNY's published figures against it.
 
 ## What it does
 
@@ -14,6 +14,7 @@ Does for one quarter what a CLO's collateral administrator does: reconciles the 
 6. Shows what the quarter's downgrade and default did to the tests, and checks two proposed trades against the reinvestment criteria, which require a failing test to be kept level or improved.
 7. Runs the Interest and Principal Priorities of Payments for the April 15, 2025 Payment Date, then again under a stress that fails the Class E par value test, so interest goes to paying down Class A.
 8. Writes a self-contained HTML report laid out like a trustee's Payment Date Report, with CSV files of every table.
+9. Reads BNY's real Payment Date Report for the deal, works its portfolio figures out again from the report's own asset tables with the same code, and sets each one next to BNY's. Only totals come out.
 
 ## Quick start
 
@@ -25,9 +26,14 @@ pip install -e ".[dev]"
 
 clo-admin download
 clo-admin run
+
+pip install -e ".[report]"
+clo-admin trustee
 ```
 
 `download` saves the ECB's monthly EURIBOR series to `data/cache/`. `run` writes `output/report.html` and its CSV files. `clo-admin run --sample` uses the 2024 and 2025 rows kept in `data/sample/` and needs no network. Other options for `run`: `--cache`, `--out` and `--refresh`.
+
+`trustee` downloads BNY's Payment Date Report for April 15, 2025 from Euronext Dublin into `data/cache/trustee/`, prints the comparison and writes `output/trustee_check.csv` and `output/trustee_check.json`. It needs pdfplumber, which the `report` extra installs. `--pdf` reads a report already on disk and `--url` downloads another one in BNY's layout.
 
 ## What the run shows
 
@@ -44,7 +50,13 @@ The Due Period from January 4 to April 3, 2025, paid on April 15, 2025:
 
 ## Checked against the real deal
 
-The tests apply the code to the deal's own figures in BNY's Payment Date Report for April 15, 2025, and get its published numbers back:
+`clo-admin trustee` takes the real portfolio from the asset tables in BNY's Payment Date Report for April 15, 2025 (135 asset lines, 125 obligors, €309.6m) and works BNY's figures out again with the code that tests the made-up book:
+
+- 20 of the 23 figures BNY prints come out the same to the printed decimal. They include the Aggregate Principal Balance of €309,643,126.27, the obligor, industry, Caa and CCC concentrations to the cent, the funded spread of €12,571,800.53, the spread of 4.23% after the fixed coupon adjustment, Moody's recovery rate, the Diversity Score of 50 and the weighted average life of 4.59 years.
+- The other three need ratings that the public report masks as "***": the Moody's ratings of 4 assets (€7.5m) and the Fitch ratings of 5 (€14.0m). Without those assets, Moody's WARF is 2,890 against BNY's 2,885, Fitch WARF 24.77 against 24.78 and Fitch's recovery rate 64.2% against 64.0%.
+- All seven recomputed quality tests reach BNY's result, including the spread test's fail at 4.23% against 4.30%.
+
+The tests also apply the code to the deal's own figures in the same report and get its published numbers back:
 
 - Interest on all six classes of Notes to the cent, for example Class A: €183,000,000 × (2.785% + 1.80%) × 90/360 = €2,097,637.50.
 - Par value ratios of 140.39%, 128.82%, 119.91%, 112.00% and 109.54% from the published Adjusted Collateral Principal Amount of €299,032,503.90.
@@ -65,6 +77,7 @@ ledger.py       the cash each account should see
 notices.py      agent notices checked against our figures
 recon.py        the daily reconciliation, its breaks, their ages and causes
 compliance.py   coverage, collateral quality and portfolio profile tests
+trustee.py      BNY's Payment Date Report read at run time, its figures worked out again
 waterfall.py    both Priorities of Payments, cures, diversion, the IRR threshold
 pipeline.py     the quarter end to end, the event effects, the trade check and the stress
 report.py       the HTML report and CSV files
@@ -88,7 +101,8 @@ cli.py          the clo-admin command
 - Interest on cash in the accounts and on Eligible Investments.
 - The annual limit on carrying unused Senior Expenses Cap forward.
 - The trustee report's other sections, such as risk retention and the full asset listing.
-- The real portfolio. Its assets, prices and ratings come from licensed sources and are not republished here; the made-up book only matches its totals. The Subordinated Notes' past distributions are made up as well.
+- The real portfolio, in the repository and in any output. Its assets, prices and ratings come from licensed sources. `clo-admin trustee` reads them from BNY's report at run time, keeps the PDF in `data/cache/`, which git ignores, and writes totals only. The made-up book only matches the real totals, and the Subordinated Notes' past distributions are made up as well.
+- The ratings the public report masks. Measures that need them leave those assets out, and the comparison says how much par that is.
 
 ## Tests
 
@@ -96,7 +110,7 @@ cli.py          the clo-admin command
 pytest
 ```
 
-96 tests, offline, in a few seconds. They check each formula by hand or against the trustee's published figures, each kind of reconciliation break on a tiny made-up statement, the LMA compensation, the cure amounts against their closed forms, and a full run: every planted break found and nothing else, the breaks adding up to the difference between statement and books on every day, and the waterfall spending exactly the Interest Proceeds available.
+128 tests, offline, in a few seconds. They check each formula by hand or against the trustee's published figures, the report reader on made-up rows in BNY's layout, each kind of reconciliation break on a tiny made-up statement, the LMA compensation, the cure amounts against their closed forms, and a full run: every planted break found and nothing else, the breaks adding up to the difference between statement and books on every day, and the waterfall spending exactly the Interest Proceeds available. One test reads BNY's real report and runs only once `clo-admin trustee` has saved it in `data/cache/`.
 
 ---
 
